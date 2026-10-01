@@ -10,4 +10,5 @@
         WindowStartupLocation="CenterScreen"
         WindowState="Maximized"
         >
+        Mój własny tekst!
     </Window>
