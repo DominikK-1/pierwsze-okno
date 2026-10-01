@@ -10,5 +10,5 @@
         WindowStartupLocation="CenterScreen"
         WindowState="Maximized"
         >
-        <Textblock text="Mój własny tekst" FontSize="32"/>
+        <Textblock text="Mój własny tekst" FontSize="32" FontWeight="Bold"/>
     </Window>
